@@ -87,8 +87,8 @@ Some sample generations and solutions are provided for you using the original ny
 
 - [AI-nyc_trip.log](AI-nyc_trip.log) -- The generated random AI log from [solution_generator.py](solution_generator.py) (feel free to run it again to make a new log and test your pruner!)
 - [nyc_trip.inputs](nyc_trip.inputs) -- The list of all possible commands that can be used in the game (NOTE: Even if they show up as [INVALID COMMAND] if attempted in the wrong context of the game.)
-- [nyc_trip.solution-IDEAL] -- The shortest possible solution to beat the game
-- [nyc_trip.solution-EXAMPLE] -- A solution created from the generated log (AI-nyc_trip.log) that was pruned down by ai_parser.cpp
+- [nyc_trip.solution-IDEAL](nyc_trip.solution-IDEAL) -- The shortest possible solution to beat the game
+- [nyc_trip.solution-EXAMPLE](nyc_trip.solution-EXAMPLE) -- A solution created from the generated log (AI-nyc_trip.log) that was pruned down by ai_parser.cpp
 
 *To run the solution_check.py code on the .solution files and see that they are still successful to beat the game, remove the `-IDEAL` and the `-EXAMPLE` from the extension.*
 
